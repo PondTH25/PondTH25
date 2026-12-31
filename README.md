@@ -5,8 +5,8 @@
 `Born in 2000` &nbsp;·&nbsp; `Sofeware Developer` &nbsp;·&nbsp; `BangkokTH`
 
 <!--START:countdown-->
-📅 Today is **Thursday, 31 December 2026**  
-⏳ **0 days** left until the end of 2026
+📅 Today is **Friday, 01 January 2027**  
+⏳ **364 days** left until the end of 2027
 <!--END:countdown-->
 
 </div>
